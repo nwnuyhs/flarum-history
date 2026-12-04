@@ -1,0 +1,38 @@
+{
+    "name": "nwnuyhs/flarum-history",
+    "description": "Browsing history for Flarum 2: every discussion a member opens, newest first, on its own page. Clear it, remove one, or pause it.",
+    "keywords": ["flarum", "history", "browsing history", "recently viewed", "view history"],
+    "type": "flarum-extension",
+    "license": "MIT",
+    "homepage": "https://github.com/nwnuyhs/flarum-history",
+    "support": {
+        "issues": "https://github.com/nwnuyhs/flarum-history/issues",
+        "source": "https://github.com/nwnuyhs/flarum-history"
+    },
+    "authors": [
+        {
+            "name": "X Theme",
+            "homepage": "https://x.it6.cc"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "flarum/core": "^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Nwnuyhs\\History\\": "src/"
+        }
+    },
+    "extra": {
+        "flarum-extension": {
+            "title": "Browsing History",
+            "category": "feature",
+            "icon": {
+                "name": "fas fa-clock-rotate-left",
+                "color": "#ffffff",
+                "backgroundColor": "#1d9bf0"
+            }
+        }
+    }
+}

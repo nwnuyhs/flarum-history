@@ -1,0 +1,13 @@
+nwnuyhs-history:
+  forum:
+    nav: 浏览历史
+    title: 浏览历史
+    subtitle: 你看过的帖子，最近看的在最上面。只有你自己能看到。
+    clear: 清空
+    clear_confirm: 清空全部浏览历史？清空后无法恢复。
+    cleared: 浏览历史已清空
+    pause: 暂停记录
+    resume: 恢复记录
+    paused: 已暂停记录，现在看帖子不会记入浏览历史。
+    remove: 从浏览历史中移除
+    empty: 还没有浏览记录，看过的帖子会出现在这里。
